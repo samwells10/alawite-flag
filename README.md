@@ -4,7 +4,7 @@ Flag of the Alawites - white field, four red triangles, gold 16-ray sun. Free SV
 
 Flag of the Alawites: a white field with four red right triangles in the corners, separated by white gaps, and a centred gold sun with 16 rays. Four rays are slightly longer than the other twelve.
 
-![Alawite flag](alawite-flag.png)
+![Alawite flag](%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%8A%D9%8A%D9%86%20PNG.png)
 
 ## Symbolism
 
