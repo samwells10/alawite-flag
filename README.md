@@ -2,7 +2,7 @@
 
 Flag of the Alawites: a white field with four separated equal red triangles in the corners, and a centred gold sun with 16 rays, 12 short and 4 slightly longer.
 
-![Alawite flag](150×90.png)
+![Alawite flag](17717×11811%20PNG.png)
 
 ## Symbolism
 
@@ -44,24 +44,4 @@ Two ratios are used together. 3:2 is the official ratio (for example 150x100 cm 
 - Sun centre: 75 cm from the left, 50 cm from the top
 - Sun bounding box: 67.48 x 64.76 cm
 - Each triangle leg: 46 cm horizontally, 34.47 cm vertically
-- Gap between triangles: 58 cm horizontally, 31.07 cm vertically
-
-### 150x90 cm (5:3)
-
-- Sun centre: 75 cm from the left, 45 cm from the top
-- Sun bounding box: 60.73 x 58.29 cm, scaled uniformly in every direction so the sun stays round and not oval
-- Each triangle leg: 41.4 cm horizontally, 31.02 cm vertically, in the same proportion as the official ratio
-- Gap between triangles: 67.2 cm horizontally, 27.96 cm vertically
-
-## Files
-
-- 90x60, 150x100 and 150x90 SVG and PDF print files
-- 17717x11811 PNG
-- 150x90 PNG
-- GIF
-
-## Licence
-
-CC0 1.0 Universal - public domain. Free to use, copy and print.
-
-Also on Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Alawite_flag_equal_triangles.svg
+- Gap between triangles: 58
