@@ -2,6 +2,8 @@
 
 Flag of the Alawites: a white field with four separated equal red triangles in the corners, and a centred gold sun with 16 rays, 12 short and 4 slightly longer.
 
+![Alawite flag](150×90.png)
+
 ## Symbolism
 
 As transmitted in local folk and oral tradition:
